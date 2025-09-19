@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "title": "30W Fast Charger",
+    "price": 19.99,
+    "image": "/product1.jpg",
+    "description": "USB-C fast charging for all devices."
+  },
+  {
+    "id": "p2",
+    "title": "Wireless Earbuds",
+    "price": 39.99,
+    "image": "/product2.jpg",
+    "description": "Comfort fit with deep bass."
+  },
+  {
+    "id": "p3",
+    "title": "Silicone Shockproof Case",
+    "price": 14.99,
+    "image": "/product3.jpg",
+    "description": "Slim, protective, stylish."
+  }
+]
